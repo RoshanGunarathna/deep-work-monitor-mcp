@@ -1,0 +1,25 @@
+{
+  "name": "deep-work-monitor-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local MCP server for Deep Work Monitor: Claude reads and plans your time blocks, with your vault decrypted on your own machine.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "tsx tests/tools.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "tsx": "^4.23.12",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
