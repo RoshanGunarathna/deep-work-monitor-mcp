@@ -2,6 +2,7 @@
   "name": "deep-work-monitor-mcp",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Local MCP server for Deep Work Monitor: Claude reads and plans your time blocks, with your vault decrypted on your own machine.",
   "type": "module",
   "engines": {
